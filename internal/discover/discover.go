@@ -443,15 +443,19 @@ func WriteText(w io.Writer, r *Result) {
 	}
 	tw.Flush()
 
+	fmt.Fprintln(w, "\nFor identification and patching only. Apply the Microsoft security update on")
+	fmt.Fprintln(w, "every affected host and restart the server.")
 	if !r.HasExposed {
 		fmt.Fprintln(w, "\nNo IIS or ASP.NET endpoints detected.")
 	} else if hasCheck {
 		fmt.Fprintln(w, "\nRisk levels are based on observable signals only. HIGH means the published")
-		fmt.Fprintln(w, "attack chain is likely reachable. Run the PowerShell host check")
-		fmt.Fprintln(w, "(Test-NemesIIS.ps1) on each IIS server for definitive patch status.")
+		fmt.Fprintln(w, "attack chain is likely reachable. Run Test-NemesIIS.ps1 on each IIS server")
+		fmt.Fprintln(w, "for definitive patch status, then apply the December 2026 .NET Framework")
+		fmt.Fprintln(w, "security update as instructed by Microsoft.")
 	} else {
-		fmt.Fprintln(w, "\nDiscovery cannot tell whether a host is patched. Run the PowerShell host")
-		fmt.Fprintln(w, "check (Test-NemesIIS.ps1) on each IIS server to determine patch status.")
+		fmt.Fprintln(w, "\nDiscovery cannot tell whether a host is patched. Run Test-NemesIIS.ps1 on")
+		fmt.Fprintln(w, "each IIS server, then apply the December 2026 .NET Framework security update")
+		fmt.Fprintln(w, "as instructed by Microsoft.")
 	}
 }
 

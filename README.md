@@ -4,7 +4,7 @@ Defensive command-line tools for responding to **NemesIIS** (**CVE-2026-142748**
 
 nemesiis-toolkit helps defenders **discover** exposed endpoints, **hunt** through IIS logs for exploitation indicators, and **report** on patch status across a fleet. It is published by [Pretera](https://pretera.com), an offensive security firm, as open-source tooling for the community.
 
-> **This tool is strictly defensive.** It never sends exploit traffic, payloads, traversal sequences, or anything that attempts to trigger the vulnerability. It makes no network calls other than the ones you ask for. It has no telemetry.
+> **This tool is strictly defensive.** Its sole purpose is to **identify** systems that may be affected by CVE-2026-142748 so they can be **patched as instructed by Microsoft**. It never sends exploit traffic, payloads, traversal sequences, or anything that attempts to trigger the vulnerability. It makes no network calls other than the ones you ask for. It has no telemetry. This tool must only be used against systems you own or have explicit written authorisation to test.
 
 ## Credits
 

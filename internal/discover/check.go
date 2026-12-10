@@ -275,10 +275,12 @@ func WriteCheckReport(w io.Writer, ep *EndpointResult) {
 	}
 
 	fmt.Fprintln(w, "")
+	fmt.Fprintln(w, "  For identification and patching only.")
+	fmt.Fprintln(w, "")
 	switch cr.RiskLevel {
 	case "HIGH":
 		fmt.Fprintln(w, "  ⚠ This host shows HIGH risk for CVE-2026-142748 (NemesIIS).")
-		fmt.Fprintln(w, "  The published attack chain is likely reachable. Prioritise patching.")
+		fmt.Fprintln(w, "  The published attack chain is likely reachable.")
 	case "MEDIUM":
 		fmt.Fprintln(w, "  This host shows MEDIUM risk for CVE-2026-142748 (NemesIIS).")
 		fmt.Fprintln(w, "  ASP.NET is confirmed but no high-risk signals were observed remotely.")
@@ -290,6 +292,8 @@ func WriteCheckReport(w io.Writer, ep *EndpointResult) {
 		fmt.Fprintln(w, "  This host does not appear to be running IIS.")
 	}
 	fmt.Fprintln(w, "")
-	fmt.Fprintln(w, "  Run Test-NemesIIS.ps1 on the server for a definitive patch verdict.")
+	fmt.Fprintln(w, "  Apply the December 2026 .NET Framework security update as instructed by")
+	fmt.Fprintln(w, "  Microsoft and restart the server. Run Test-NemesIIS.ps1 for a definitive")
+	fmt.Fprintln(w, "  patch verdict.")
 	fmt.Fprintln(w, "")
 }

@@ -85,14 +85,17 @@ footer a{color:var(--text2)}
   </header>
 
   <div class="card disclaimer">
-    <h3>Authorisation Required</h3>
-    <p>This tool sends HTTP requests to the target host to assess its exposure to CVE-2026-142748 (NemesIIS).
-       It sends only ordinary GET requests that any browser would make. It does not send exploit traffic,
-       payloads, or traversal sequences.</p>
-    <p>You must have explicit authorisation from the asset owner before scanning any target.</p>
+    <h3>Identification Only</h3>
+    <p>This tool is strictly for <strong>identifying</strong> systems that may be affected by
+       CVE-2026-142748 (NemesIIS) so they can be <strong>patched as instructed by Microsoft</strong>.
+       It sends only ordinary GET requests that any browser would make. It does not send exploit
+       traffic, payloads, or traversal sequences.</p>
+    <p>You must only use this tool against systems you own or have explicit written authorisation
+       to test. After identification, apply the December 2026 .NET Framework security update from
+       Microsoft and restart the server.</p>
     <label>
       <input type="checkbox" id="consent">
-      I confirm that I own this host or have written authorisation to test it.
+      I confirm that I own this host or have written authorisation to test it, and I will use the results only to apply the Microsoft security update.
     </label>
   </div>
 
@@ -108,8 +111,8 @@ footer a{color:var(--text2)}
   <div id="result"></div>
 
   <footer>
-    <p><a href="https://github.com/pretera/nemesiis-toolkit">nemesiis-toolkit</a> by <a href="https://pretera.com">Pretera</a> &middot; Defensive tooling for the community</p>
-    <p style="margin-top:0.3rem">This is a risk assessment, not a definitive vulnerability scan. Run Test-NemesIIS.ps1 on the host for a patch verdict.</p>
+    <p><a href="https://github.com/pretera/nemesiis-toolkit">nemesiis-toolkit</a> by <a href="https://pretera.com">Pretera</a> &middot; For identification and patching only</p>
+    <p style="margin-top:0.3rem">This is a risk assessment, not a definitive vulnerability scan. Apply the <a href="https://msrc.microsoft.com">Microsoft security update</a> and run Test-NemesIIS.ps1 on the host for a definitive patch verdict.</p>
   </footer>
 </div>
 
