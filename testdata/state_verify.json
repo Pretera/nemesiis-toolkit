@@ -1,0 +1,32 @@
+{
+  "Tool": "Test-NemesIIS.ps1",
+  "Version": "1.0.0",
+  "Cve": "CVE-2026-142748",
+  "Mode": "Verify",
+  "GeneratedAtUtc": "2026-12-10T10:00:00Z",
+  "Hosts": [
+    {
+      "ComputerName": "WEB01",
+      "CollectedAtUtc": "2026-12-10T10:00:00Z",
+      "Os": "Windows Server 2022 (build 20348)",
+      "Verdict": "PROTECTED",
+      "ExitCode": 0,
+      "IisInstalled": true,
+      "IisVersion": "10.0",
+      "W3svcState": "Running",
+      "AspNetRegistered": true,
+      "SystemWeb": [
+        {"Path": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Web.dll", "Version": "4.8.4813.0", "Line": ".NET Framework 4.8", "FixedBuild": "4.8.4813.0", "Status": "Patched", "Note": ""}
+      ],
+      "Applications": [
+        {"Site": "Default Web Site", "AppPath": "/", "TargetFramework": "4.5", "LegacyPathHandling": true, "Managed": true},
+        {"Site": "Default Web Site", "AppPath": "/api", "TargetFramework": "4.8", "LegacyPathHandling": false, "Managed": true}
+      ],
+      "RebootPending": false,
+      "RestartNeeded": false,
+      "HuntIndicators": 0,
+      "Findings": []
+    }
+  ],
+  "Raw": []
+}
