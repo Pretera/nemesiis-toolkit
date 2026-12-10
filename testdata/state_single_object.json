@@ -1,0 +1,25 @@
+{
+  "Tool": "Test-NemesIIS.ps1",
+  "Version": "1.0.0",
+  "Cve": "CVE-2026-142748",
+  "Mode": "Check",
+  "GeneratedAtUtc": "2026-12-09T15:00:00Z",
+  "Hosts": {
+    "ComputerName": "WEB03",
+    "CollectedAtUtc": "2026-12-09T15:00:00Z",
+    "Os": "Windows Server 2016 (build 14393)",
+    "Verdict": "PATCHED_RESTART_REQUIRED",
+    "ExitCode": 2,
+    "IisInstalled": true,
+    "IisVersion": "10.0",
+    "W3svcState": "Running",
+    "AspNetRegistered": true,
+    "SystemWeb": {"Path": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Web.dll", "Version": "4.7.4152.0", "Line": ".NET Framework 4.6.2 to 4.7.2", "FixedBuild": "4.7.4152.0", "Status": "Patched", "Note": ""},
+    "Applications": {"Site": "Default Web Site", "AppPath": "/", "TargetFramework": null, "LegacyPathHandling": true, "Managed": true},
+    "RebootPending": true,
+    "RestartNeeded": true,
+    "HuntIndicators": 0,
+    "Findings": "A reboot is pending. The fix is not active until the server restarts."
+  },
+  "Raw": []
+}

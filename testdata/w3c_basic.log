@@ -1,0 +1,20 @@
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Date: 2026-12-09 00:00:00
+#Fields: date time s-ip cs-method cs-uri-stem cs-uri-query s-port cs-username c-ip cs(User-Agent) sc-status sc-substatus sc-win32-status time-taken
+2026-12-09 10:00:00 192.168.1.1 GET / - 80 - 10.0.0.1 Mozilla/5.0 200 0 0 125
+2026-12-09 10:00:01 192.168.1.1 GET /images/logo.png - 80 - 10.0.0.1 Mozilla/5.0 200 0 0 50
+2026-12-09 10:01:00 192.168.1.1 GET /WinSxS/x86_webengine4_31bf3856ad364e35_4.0.10011.0/test.aspx - 80 - 10.0.0.2 Mozilla/5.0 404 0 0 15
+2026-12-09 10:01:01 192.168.1.1 GET /app/.../.../.../secret.aspx - 80 - 10.0.0.3 Mozilla/5.0 404 0 0 10
+2026-12-09 10:02:00 192.168.1.1 GET /page.aspx foo=%E2%80%9D 80 - 10.0.0.4 Mozilla/5.0 500 0 0 20
+2026-12-09 10:02:01 192.168.1.1 GET /page.aspx bar=%u201D 80 - 10.0.0.4 Mozilla/5.0 500 0 0 20
+2026-12-09 10:02:02 192.168.1.1 GET /page.aspx baz=%E2%80%A8 80 - 10.0.0.4 Mozilla/5.0 500 0 0 20
+2026-12-09 10:03:00 192.168.1.1 GET /o_abc123.txt - 80 - 10.0.0.5 - 200 0 0 5
+2026-12-09 10:03:01 192.168.1.1 POST /o_abc123.txt - 80 - 10.0.0.5 Mozilla/5.0 200 0 0 5
+2026-12-09 10:04:00 192.168.1.1 GET /app.aspx NEMESIIS-RCE 80 - 10.0.0.6 Mozilla/5.0 200 0 0 10
+2026-12-09 10:04:01 192.168.1.1 GET /app.aspx NEMESIIS-CMD-BEGIN 80 - 10.0.0.6 Mozilla/5.0 200 0 0 10
+2026-12-09 10:04:02 192.168.1.1 GET /app.aspx NEMESIIS-CMD-END 80 - 10.0.0.6 Mozilla/5.0 200 0 0 10
+2026-12-09 10:05:00 192.168.1.1 GET /(S(abc123))/WinSxS/evil.aspx - 80 - 10.0.0.7 Mozilla/5.0 200 0 0 10
+2026-12-09 10:05:01 192.168.1.1 GET /(X(def456))/normal.aspx - 80 - 10.0.0.8 Mozilla/5.0 200 0 0 10
+2026-12-09 10:06:00 192.168.1.1 GET /WinSxS/path1/page.aspx - 80 - 10.0.0.9 Mozilla/5.0 404 0 0 10
+2026-12-09 10:06:01 192.168.1.1 GET /WinSxS/path2/page.aspx - 80 - 10.0.0.9 Mozilla/5.0 404 0 0 10

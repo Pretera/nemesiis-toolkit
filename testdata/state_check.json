@@ -1,0 +1,53 @@
+{
+  "Tool": "Test-NemesIIS.ps1",
+  "Version": "1.0.0",
+  "Cve": "CVE-2026-142748",
+  "Mode": "Check",
+  "GeneratedAtUtc": "2026-12-09T14:00:00Z",
+  "Hosts": [
+    {
+      "ComputerName": "WEB01",
+      "CollectedAtUtc": "2026-12-09T14:00:00Z",
+      "Os": "Windows Server 2022 (build 20348)",
+      "Verdict": "VULNERABLE",
+      "ExitCode": 1,
+      "IisInstalled": true,
+      "IisVersion": "10.0",
+      "W3svcState": "Running",
+      "AspNetRegistered": true,
+      "SystemWeb": [
+        {"Path": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Web.dll", "Version": "4.8.4600.0", "Line": ".NET Framework 4.8", "FixedBuild": "4.8.4813.0", "Status": "Vulnerable", "Note": ""}
+      ],
+      "Applications": [
+        {"Site": "Default Web Site", "AppPath": "/", "TargetFramework": "4.5", "LegacyPathHandling": true, "Managed": true},
+        {"Site": "Default Web Site", "AppPath": "/api", "TargetFramework": "4.8", "LegacyPathHandling": false, "Managed": true}
+      ],
+      "RebootPending": false,
+      "RestartNeeded": false,
+      "HuntIndicators": 0,
+      "Findings": ["C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Web.dll is 4.8.4600.0; fixed build is 4.8.4813.0.", "1 of 2 managed application(s) use legacy path handling (targetFramework undeclared or below 4.6.2)."]
+    },
+    {
+      "ComputerName": "WEB02",
+      "CollectedAtUtc": "2026-12-09T14:00:01Z",
+      "Os": "Windows Server 2019 (build 17763)",
+      "Verdict": "PROTECTED",
+      "ExitCode": 0,
+      "IisInstalled": true,
+      "IisVersion": "10.0",
+      "W3svcState": "Running",
+      "AspNetRegistered": true,
+      "SystemWeb": [
+        {"Path": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Web.dll", "Version": "4.8.4813.0", "Line": ".NET Framework 4.8", "FixedBuild": "4.8.4813.0", "Status": "Patched", "Note": ""}
+      ],
+      "Applications": [
+        {"Site": "Default Web Site", "AppPath": "/", "TargetFramework": "4.8", "LegacyPathHandling": false, "Managed": true}
+      ],
+      "RebootPending": false,
+      "RestartNeeded": false,
+      "HuntIndicators": 2,
+      "Findings": []
+    }
+  ],
+  "Raw": []
+}
